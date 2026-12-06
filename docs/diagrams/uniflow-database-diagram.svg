@@ -1,0 +1,432 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2080" height="1430" viewBox="0 0 2080 1430" font-family="Segoe UI, Inter, Arial, sans-serif">
+<rect width="100%" height="100%" fill="#141414"/>
+<text x="30" y="48" font-size="30" font-weight="700" fill="#f0f0f0">UniFlow — ma'lumotlar bazasi tuzilmasi (ER diagramma)</text>
+<text x="30" y="80" font-size="15" fill="#bdbdbd">55 ta Prisma model + 1 yashirin M:N jadval (_SubjectToTeacher) · 51 ta foreign key · 14 ta FK'siz mantiqiy bog'lanish (uzuq chiziq) · Manba: backend/prisma/schema.prisma</text>
+<text x="30" y="104" font-size="13" fill="#8f8f8f">Rollar (User.role): STUDENT → Student (1:0..1), TEACHER → Teacher (1:0..1), STAFF / MANAGER / ADMIN — profilga bog'lanmaydi. Ruxsatlar: RolePermission(role) → Permission(name).</text>
+<g transform="translate(20, 120)">
+<rect x="10" y="10" width="1556" height="186" rx="10" fill="#1b1b1b" stroke="#2a2a2a"/>
+<circle cx="26" cy="25" r="4" fill="#5aa0f0"/>
+<text x="36" y="29" font-size="12" font-weight="600" fill="#bdbdbd">Foydalanuvchilar, kirish, rollar va AI chat</text>
+<rect x="1580" y="10" width="450" height="186" rx="10" fill="#1b1b1b" stroke="#2a2a2a"/>
+<circle cx="1596" cy="25" r="4" fill="#a58cf0"/>
+<text x="1606" y="29" font-size="12" font-weight="600" fill="#bdbdbd">AI sozlamalari</text>
+<rect x="10" y="220" width="2020" height="250" rx="10" fill="#1b1b1b" stroke="#2a2a2a"/>
+<circle cx="26" cy="235" r="4" fill="#5cc28a"/>
+<text x="36" y="239" font-size="12" font-weight="600" fill="#bdbdbd">O'quv tuzilmasi: talaba, guruh, fan, o'qituvchi</text>
+<rect x="10" y="490" width="2020" height="300" rx="10" fill="#1b1b1b" stroke="#2a2a2a"/>
+<circle cx="26" cy="505" r="4" fill="#f0a050"/>
+<text x="36" y="509" font-size="12" font-weight="600" fill="#bdbdbd">Dars jarayoni: dars, davomat, baholar, jadval</text>
+<rect x="10" y="815" width="876" height="415" rx="10" fill="#1b1b1b" stroke="#2a2a2a"/>
+<circle cx="26" cy="830" r="4" fill="#9a9a9a"/>
+<text x="36" y="834" font-size="12" font-weight="600" fill="#bdbdbd">Google Sheets sinxronizatsiya (FK yo'q)</text>
+<rect x="900" y="815" width="666" height="315" rx="10" fill="#1b1b1b" stroke="#2a2a2a"/>
+<circle cx="916" cy="830" r="4" fill="#4cc4d0"/>
+<text x="926" y="834" font-size="12" font-weight="600" fill="#bdbdbd">Universitet ma'lumotlari</text>
+<rect x="1580" y="815" width="450" height="315" rx="10" fill="#1b1b1b" stroke="#2a2a2a"/>
+<circle cx="1596" cy="830" r="4" fill="#e07ab0"/>
+<text x="1606" y="834" font-size="12" font-weight="600" fill="#bdbdbd">AI Receptionist (LEIA)</text>
+<path d="M 574 86 C 574 110, 951.3333333333334 106, 951.3333333333334 130" fill="none" stroke="#9a9a9a" stroke-width="1.2" opacity="0.85"/>
+<path d="M 568.0 93.0 L 580.0 93.0" stroke="#9a9a9a" stroke-width="1.3" fill="none"/><circle cx="574.0" cy="101.0" r="3.5" fill="#141414" stroke="#9a9a9a" stroke-width="1.3"/>
+<path d="M 957.3 123.0 L 945.3 123.0 M 957.3 118.0 L 945.3 118.0" stroke="#9a9a9a" stroke-width="1.3" fill="none"/>
+<path d="M 794 86 C 794 110, 982.6666666666666 106, 982.6666666666666 130" fill="none" stroke="#9a9a9a" stroke-width="1.2" opacity="0.85"/>
+<path d="M 787.0 86.0 L 794.0 97.0 M 801.0 86.0 L 794.0 97.0 M 794.0 86.0 L 794.0 97.0" stroke="#9a9a9a" stroke-width="1.3" fill="none"/><circle cx="794.0" cy="101.0" r="3.5" fill="#141414" stroke="#9a9a9a" stroke-width="1.3"/>
+<path d="M 988.7 123.0 L 976.7 123.0 M 988.7 118.0 L 976.7 118.0" stroke="#9a9a9a" stroke-width="1.3" fill="none"/>
+<path d="M 1014 86 C 1014 110, 1014 106, 1014 130" fill="none" stroke="#9a9a9a" stroke-width="1.2" opacity="0.85"/>
+<path d="M 1007.0 86.0 L 1014.0 97.0 M 1021.0 86.0 L 1014.0 97.0 M 1014.0 86.0 L 1014.0 97.0" stroke="#9a9a9a" stroke-width="1.3" fill="none"/><circle cx="1014.0" cy="101.0" r="3.5" fill="#141414" stroke="#9a9a9a" stroke-width="1.3"/>
+<path d="M 1020.0 123.0 L 1008.0 123.0 M 1020.0 118.0 L 1008.0 118.0" stroke="#9a9a9a" stroke-width="1.3" fill="none"/>
+<path d="M 1234 86 C 1234 110, 1045.3333333333333 106, 1045.3333333333333 130" fill="none" stroke="#9a9a9a" stroke-width="1.2" opacity="0.85"/>
+<path d="M 1227.0 86.0 L 1234.0 97.0 M 1241.0 86.0 L 1234.0 97.0 M 1234.0 86.0 L 1234.0 97.0" stroke="#9a9a9a" stroke-width="1.3" fill="none"/><circle cx="1234.0" cy="101.0" r="3.5" fill="#141414" stroke="#9a9a9a" stroke-width="1.3"/>
+<path d="M 1051.3 123.0 L 1039.3 123.0 M 1051.3 118.0 L 1039.3 118.0" stroke="#9a9a9a" stroke-width="1.3" fill="none"/>
+<path d="M 1360 63 C 1336 63, 1352 63, 1328 63" fill="none" stroke="#9a9a9a" stroke-width="1.2" opacity="0.85"/>
+<path d="M 1360.0 56.0 L 1349.0 63.0 M 1360.0 70.0 L 1349.0 63.0 M 1360.0 63.0 L 1349.0 63.0" stroke="#9a9a9a" stroke-width="1.3" fill="none"/><circle cx="1345.0" cy="63.0" r="3.5" fill="#141414" stroke="#9a9a9a" stroke-width="1.3"/>
+<path d="M 1335.0 69.0 L 1335.0 57.0 M 1340.0 69.0 L 1340.0 57.0" stroke="#9a9a9a" stroke-width="1.3" fill="none"/>
+<path d="M 1454 86 C 1454 110, 1076.6666666666667 106, 1076.6666666666667 130" fill="none" stroke="#9a9a9a" stroke-width="1.2" opacity="0.85"/>
+<path d="M 1447.0 86.0 L 1454.0 97.0 M 1461.0 86.0 L 1454.0 97.0 M 1454.0 86.0 L 1454.0 97.0" stroke="#9a9a9a" stroke-width="1.3" fill="none"/><circle cx="1454.0" cy="101.0" r="3.5" fill="#141414" stroke="#9a9a9a" stroke-width="1.3"/>
+<path d="M 1082.7 123.0 L 1070.7 123.0 M 1082.7 118.0 L 1070.7 118.0" stroke="#9a9a9a" stroke-width="1.3" fill="none"/>
+<path d="M 1360 153 C 1234 153, 1234 153, 1108 153" fill="none" stroke="#9a9a9a" stroke-width="1.2" opacity="0.85"/>
+<path d="M 1360.0 146.0 L 1349.0 153.0 M 1360.0 160.0 L 1349.0 153.0 M 1360.0 153.0 L 1349.0 153.0" stroke="#9a9a9a" stroke-width="1.3" fill="none"/><circle cx="1345.0" cy="153.0" r="3.5" fill="#141414" stroke="#9a9a9a" stroke-width="1.3"/>
+<path d="M 1115.0 159.0 L 1115.0 147.0" stroke="#9a9a9a" stroke-width="1.3" fill="none"/><circle cx="1123.0" cy="153.0" r="3.5" fill="#141414" stroke="#9a9a9a" stroke-width="1.3"/>
+<path d="M 260 153 C 236 153, 252 153, 228 153" fill="none" stroke="#9a9a9a" stroke-width="1.2" opacity="0.85"/>
+<path d="M 260.0 146.0 L 249.0 153.0 M 260.0 160.0 L 249.0 153.0 M 260.0 153.0 L 249.0 153.0" stroke="#9a9a9a" stroke-width="1.3" fill="none"/><circle cx="245.0" cy="153.0" r="3.5" fill="#141414" stroke="#9a9a9a" stroke-width="1.3"/>
+<path d="M 235.0 159.0 L 235.0 147.0 M 240.0 159.0 L 240.0 147.0" stroke="#9a9a9a" stroke-width="1.3" fill="none"/>
+<path d="M 982.6666666666666 176 C 982.6666666666666 288, 354 288, 354 400" fill="none" stroke="#9a9a9a" stroke-width="1.2" opacity="0.85"/>
+<path d="M 976.7 183.0 L 988.7 183.0" stroke="#9a9a9a" stroke-width="1.3" fill="none"/><circle cx="982.7" cy="191.0" r="3.5" fill="#141414" stroke="#9a9a9a" stroke-width="1.3"/>
+<path d="M 360.0 393.0 L 348.0 393.0" stroke="#9a9a9a" stroke-width="1.3" fill="none"/><circle cx="354.0" cy="385.0" r="3.5" fill="#141414" stroke="#9a9a9a" stroke-width="1.3"/>
+<path d="M 1045.3333333333333 176 C 1045.3333333333333 288, 1674 288, 1674 400" fill="none" stroke="#9a9a9a" stroke-width="1.2" opacity="0.85"/>
+<path d="M 1039.3 183.0 L 1051.3 183.0" stroke="#9a9a9a" stroke-width="1.3" fill="none"/><circle cx="1045.3" cy="191.0" r="3.5" fill="#141414" stroke="#9a9a9a" stroke-width="1.3"/>
+<path d="M 1680.0 393.0 L 1668.0 393.0" stroke="#9a9a9a" stroke-width="1.3" fill="none"/><circle cx="1674.0" cy="385.0" r="3.5" fill="#141414" stroke="#9a9a9a" stroke-width="1.3"/>
+<path d="M 1662.6666666666667 86 C 1662.6666666666667 110, 1662.6666666666667 106, 1662.6666666666667 130" fill="none" stroke="#9a9a9a" stroke-width="1.2" opacity="0.85"/>
+<path d="M 1655.7 86.0 L 1662.7 97.0 M 1669.7 86.0 L 1662.7 97.0 M 1662.7 86.0 L 1662.7 97.0" stroke="#9a9a9a" stroke-width="1.3" fill="none"/><circle cx="1662.7" cy="101.0" r="3.5" fill="#141414" stroke="#9a9a9a" stroke-width="1.3"/>
+<path d="M 1668.7 123.0 L 1656.7 123.0" stroke="#9a9a9a" stroke-width="1.3" fill="none"/><circle cx="1662.7" cy="115.0" r="3.5" fill="#141414" stroke="#9a9a9a" stroke-width="1.3"/>
+<path d="M 1725.3333333333333 86 C 1725.3333333333333 110, 1725.3333333333333 106, 1725.3333333333333 130" fill="none" stroke="#9a9a9a" stroke-width="1.2" opacity="0.85"/>
+<path d="M 1718.3 86.0 L 1725.3 97.0 M 1732.3 86.0 L 1725.3 97.0 M 1725.3 86.0 L 1725.3 97.0" stroke="#9a9a9a" stroke-width="1.3" fill="none"/><circle cx="1725.3" cy="101.0" r="3.5" fill="#141414" stroke="#9a9a9a" stroke-width="1.3"/>
+<path d="M 1731.3 123.0 L 1719.3 123.0" stroke="#9a9a9a" stroke-width="1.3" fill="none"/><circle cx="1725.3" cy="115.0" r="3.5" fill="#141414" stroke="#9a9a9a" stroke-width="1.3"/>
+<path d="M 762.6666666666666 400 C 762.6666666666666 363, 872.6666666666666 363, 872.6666666666666 326" fill="none" stroke="#9a9a9a" stroke-width="1.2" opacity="0.85"/>
+<path d="M 769.7 400.0 L 762.7 389.0 M 755.7 400.0 L 762.7 389.0 M 762.7 400.0 L 762.7 389.0" stroke="#9a9a9a" stroke-width="1.3" fill="none"/><circle cx="762.7" cy="385.0" r="3.5" fill="#141414" stroke="#9a9a9a" stroke-width="1.3"/>
+<path d="M 866.7 333.0 L 878.7 333.0" stroke="#9a9a9a" stroke-width="1.3" fill="none"/><circle cx="872.7" cy="341.0" r="3.5" fill="#141414" stroke="#9a9a9a" stroke-width="1.3"/>
+<path d="M 825.3333333333334 400 C 825.3333333333334 363, 1092.6666666666667 363, 1092.6666666666667 326" fill="none" stroke="#9a9a9a" stroke-width="1.2" opacity="0.85"/>
+<path d="M 832.3 400.0 L 825.3 389.0 M 818.3 400.0 L 825.3 389.0 M 825.3 400.0 L 825.3 389.0" stroke="#9a9a9a" stroke-width="1.3" fill="none"/><circle cx="825.3" cy="385.0" r="3.5" fill="#141414" stroke="#9a9a9a" stroke-width="1.3"/>
+<path d="M 1086.7 333.0 L 1098.7 333.0" stroke="#9a9a9a" stroke-width="1.3" fill="none"/><circle cx="1092.7" cy="341.0" r="3.5" fill="#141414" stroke="#9a9a9a" stroke-width="1.3"/>
+<path d="M 1202.6666666666667 400 C 1202.6666666666667 363, 935.3333333333334 363, 935.3333333333334 326" fill="none" stroke="#9a9a9a" stroke-width="1.2" opacity="0.85"/>
+<path d="M 1209.7 400.0 L 1202.7 389.0 M 1195.7 400.0 L 1202.7 389.0 M 1202.7 400.0 L 1202.7 389.0" stroke="#9a9a9a" stroke-width="1.3" fill="none"/><circle cx="1202.7" cy="385.0" r="3.5" fill="#141414" stroke="#9a9a9a" stroke-width="1.3"/>
+<path d="M 929.3 333.0 L 941.3 333.0" stroke="#9a9a9a" stroke-width="1.3" fill="none"/><circle cx="935.3" cy="341.0" r="3.5" fill="#141414" stroke="#9a9a9a" stroke-width="1.3"/>
+<path d="M 1265.3333333333333 400 C 1265.3333333333333 363, 1155.3333333333333 363, 1155.3333333333333 326" fill="none" stroke="#9a9a9a" stroke-width="1.2" opacity="0.85"/>
+<path d="M 1272.3 400.0 L 1265.3 389.0 M 1258.3 400.0 L 1265.3 389.0 M 1265.3 400.0 L 1265.3 389.0" stroke="#9a9a9a" stroke-width="1.3" fill="none"/><circle cx="1265.3" cy="385.0" r="3.5" fill="#141414" stroke="#9a9a9a" stroke-width="1.3"/>
+<path d="M 1149.3 333.0 L 1161.3 333.0" stroke="#9a9a9a" stroke-width="1.3" fill="none"/><circle cx="1155.3" cy="341.0" r="3.5" fill="#141414" stroke="#9a9a9a" stroke-width="1.3"/>
+<path d="M 480 423 C 456 423, 472 423, 448 423" fill="none" stroke="#9a9a9a" stroke-width="1.2" opacity="0.85"/>
+<path d="M 480.0 416.0 L 469.0 423.0 M 480.0 430.0 L 469.0 423.0 M 480.0 423.0 L 469.0 423.0" stroke="#9a9a9a" stroke-width="1.3" fill="none"/><circle cx="465.0" cy="423.0" r="3.5" fill="#141414" stroke="#9a9a9a" stroke-width="1.3"/>
+<path d="M 455.0 429.0 L 455.0 417.0 M 460.0 429.0 L 460.0 417.0" stroke="#9a9a9a" stroke-width="1.3" fill="none"/>
+<path d="M 668 423 C 692 423, 676 423, 700 423" fill="none" stroke="#9a9a9a" stroke-width="1.2" opacity="0.85"/>
+<path d="M 668.0 430.0 L 679.0 423.0 M 668.0 416.0 L 679.0 423.0 M 668.0 423.0 L 679.0 423.0" stroke="#9a9a9a" stroke-width="1.3" fill="none"/><circle cx="683.0" cy="423.0" r="3.5" fill="#141414" stroke="#9a9a9a" stroke-width="1.3"/>
+<path d="M 693.0 417.0 L 693.0 429.0 M 688.0 417.0 L 688.0 429.0" stroke="#9a9a9a" stroke-width="1.3" fill="none"/>
+<path d="M 1360 423 C 1336 423, 1352 423, 1328 423" fill="none" stroke="#9a9a9a" stroke-width="1.2" opacity="0.85"/>
+<path d="M 1360.0 416.0 L 1349.0 423.0 M 1360.0 430.0 L 1349.0 423.0 M 1360.0 423.0 L 1349.0 423.0" stroke="#9a9a9a" stroke-width="1.3" fill="none"/><circle cx="1345.0" cy="423.0" r="3.5" fill="#141414" stroke="#9a9a9a" stroke-width="1.3"/>
+<path d="M 1335.0 429.0 L 1335.0 417.0 M 1340.0 429.0 L 1340.0 417.0" stroke="#9a9a9a" stroke-width="1.3" fill="none"/>
+<path d="M 1548 423 C 1572 423, 1556 423, 1580 423" fill="none" stroke="#9a9a9a" stroke-width="1.2" opacity="0.85"/>
+<path d="M 1548.0 430.0 L 1559.0 423.0 M 1548.0 416.0 L 1559.0 423.0 M 1548.0 423.0 L 1559.0 423.0" stroke="#9a9a9a" stroke-width="1.3" fill="none"/><circle cx="1563.0" cy="423.0" r="3.5" fill="#141414" stroke="#9a9a9a" stroke-width="1.3"/>
+<path d="M 1573.0 417.0 L 1573.0 429.0 M 1568.0 417.0 L 1568.0 429.0" stroke="#9a9a9a" stroke-width="1.3" fill="none"/>
+<path d="M 1768 423 C 1792 423, 1776 423, 1800 423" fill="none" stroke="#9a9a9a" stroke-width="1.2" opacity="0.85"/>
+<path d="M 1768.0 430.0 L 1779.0 423.0 M 1768.0 416.0 L 1779.0 423.0 M 1768.0 423.0 L 1779.0 423.0" stroke="#9a9a9a" stroke-width="1.3" fill="none"/><circle cx="1783.0" cy="423.0" r="3.5" fill="#141414" stroke="#9a9a9a" stroke-width="1.3"/>
+<path d="M 1793.0 417.0 L 1793.0 429.0" stroke="#9a9a9a" stroke-width="1.3" fill="none"/><circle cx="1785.0" cy="423.0" r="3.5" fill="#141414" stroke="#9a9a9a" stroke-width="1.3"/>
+<path d="M 527 540 C 527 493, 731.3333333333334 493, 731.3333333333334 446" fill="none" stroke="#9a9a9a" stroke-width="1.2" opacity="0.85"/>
+<path d="M 534.0 540.0 L 527.0 529.0 M 520.0 540.0 L 527.0 529.0 M 527.0 540.0 L 527.0 529.0" stroke="#9a9a9a" stroke-width="1.3" fill="none"/><circle cx="527.0" cy="525.0" r="3.5" fill="#141414" stroke="#9a9a9a" stroke-width="1.3"/>
+<path d="M 725.3 453.0 L 737.3 453.0 M 725.3 458.0 L 737.3 458.0" stroke="#9a9a9a" stroke-width="1.3" fill="none"/>
+<path d="M 574 540 C 574 493, 1171.3333333333333 493, 1171.3333333333333 446" fill="none" stroke="#9a9a9a" stroke-width="1.2" opacity="0.85"/>
+<path d="M 581.0 540.0 L 574.0 529.0 M 567.0 540.0 L 574.0 529.0 M 574.0 540.0 L 574.0 529.0" stroke="#9a9a9a" stroke-width="1.3" fill="none"/><circle cx="574.0" cy="525.0" r="3.5" fill="#141414" stroke="#9a9a9a" stroke-width="1.3"/>
+<path d="M 1165.3 453.0 L 1177.3 453.0 M 1165.3 458.0 L 1177.3 458.0" stroke="#9a9a9a" stroke-width="1.3" fill="none"/>
+<path d="M 621 540 C 621 493, 1655.2 493, 1655.2 446" fill="none" stroke="#9a9a9a" stroke-width="1.2" opacity="0.85"/>
+<path d="M 628.0 540.0 L 621.0 529.0 M 614.0 540.0 L 621.0 529.0 M 621.0 540.0 L 621.0 529.0" stroke="#9a9a9a" stroke-width="1.3" fill="none"/><circle cx="621.0" cy="525.0" r="3.5" fill="#141414" stroke="#9a9a9a" stroke-width="1.3"/>
+<path d="M 1649.2 453.0 L 1661.2 453.0 M 1649.2 458.0 L 1661.2 458.0" stroke="#9a9a9a" stroke-width="1.3" fill="none"/>
+<path d="M 448 563 C 472 563, 456 563, 480 563" fill="none" stroke="#9a9a9a" stroke-width="1.2" opacity="0.85"/>
+<path d="M 448.0 570.0 L 459.0 563.0 M 448.0 556.0 L 459.0 563.0 M 448.0 563.0 L 459.0 563.0" stroke="#9a9a9a" stroke-width="1.3" fill="none"/><circle cx="463.0" cy="563.0" r="3.5" fill="#141414" stroke="#9a9a9a" stroke-width="1.3"/>
+<path d="M 473.0 557.0 L 473.0 569.0 M 468.0 557.0 L 468.0 569.0" stroke="#9a9a9a" stroke-width="1.3" fill="none"/>
+<path d="M 354 540 C 354 493, 401 493, 401 446" fill="none" stroke="#9a9a9a" stroke-width="1.2" opacity="0.85"/>
+<path d="M 361.0 540.0 L 354.0 529.0 M 347.0 540.0 L 354.0 529.0 M 354.0 540.0 L 354.0 529.0" stroke="#9a9a9a" stroke-width="1.3" fill="none"/><circle cx="354.0" cy="525.0" r="3.5" fill="#141414" stroke="#9a9a9a" stroke-width="1.3"/>
+<path d="M 395.0 453.0 L 407.0 453.0 M 395.0 458.0 L 407.0 458.0" stroke="#9a9a9a" stroke-width="1.3" fill="none"/>
+<path d="M 982.6666666666666 540 C 982.6666666666666 493, 794 493, 794 446" fill="none" stroke="#9a9a9a" stroke-width="1.2" opacity="0.85"/>
+<path d="M 989.7 540.0 L 982.7 529.0 M 975.7 540.0 L 982.7 529.0 M 982.7 540.0 L 982.7 529.0" stroke="#9a9a9a" stroke-width="1.3" fill="none"/><circle cx="982.7" cy="525.0" r="3.5" fill="#141414" stroke="#9a9a9a" stroke-width="1.3"/>
+<path d="M 788.0 453.0 L 800.0 453.0 M 788.0 458.0 L 800.0 458.0" stroke="#9a9a9a" stroke-width="1.3" fill="none"/>
+<path d="M 1045.3333333333333 540 C 1045.3333333333333 493, 1234 493, 1234 446" fill="none" stroke="#9a9a9a" stroke-width="1.2" opacity="0.85"/>
+<path d="M 1052.3 540.0 L 1045.3 529.0 M 1038.3 540.0 L 1045.3 529.0 M 1045.3 540.0 L 1045.3 529.0" stroke="#9a9a9a" stroke-width="1.3" fill="none"/><circle cx="1045.3" cy="525.0" r="3.5" fill="#141414" stroke="#9a9a9a" stroke-width="1.3"/>
+<path d="M 1228.0 453.0 L 1240.0 453.0 M 1228.0 458.0 L 1240.0 458.0" stroke="#9a9a9a" stroke-width="1.3" fill="none"/>
+<path d="M 134 586 C 134 666, 1014 666, 1014 586" fill="none" stroke="#9a9a9a" stroke-width="1.2" opacity="0.85"/>
+<path d="M 127.0 586.0 L 134.0 597.0 M 141.0 586.0 L 134.0 597.0 M 134.0 586.0 L 134.0 597.0" stroke="#9a9a9a" stroke-width="1.3" fill="none"/><circle cx="134.0" cy="601.0" r="3.5" fill="#141414" stroke="#9a9a9a" stroke-width="1.3"/>
+<path d="M 1008.0 593.0 L 1020.0 593.0 M 1008.0 598.0 L 1020.0 598.0" stroke="#9a9a9a" stroke-width="1.3" fill="none"/>
+<path d="M 134 540 C 134 493, 283.5 493, 283.5 446" fill="none" stroke="#9a9a9a" stroke-width="1.2" opacity="0.85"/>
+<path d="M 141.0 540.0 L 134.0 529.0 M 127.0 540.0 L 134.0 529.0 M 134.0 540.0 L 134.0 529.0" stroke="#9a9a9a" stroke-width="1.3" fill="none"/><circle cx="134.0" cy="525.0" r="3.5" fill="#141414" stroke="#9a9a9a" stroke-width="1.3"/>
+<path d="M 277.5 453.0 L 289.5 453.0 M 277.5 458.0 L 289.5 458.0" stroke="#9a9a9a" stroke-width="1.3" fill="none"/>
+<path d="M 1407 586 C 1407 633, 1234 633, 1234 680" fill="none" stroke="#9a9a9a" stroke-width="1.2" opacity="0.85"/>
+<path d="M 1400.0 586.0 L 1407.0 597.0 M 1414.0 586.0 L 1407.0 597.0 M 1407.0 586.0 L 1407.0 597.0" stroke="#9a9a9a" stroke-width="1.3" fill="none"/><circle cx="1407.0" cy="601.0" r="3.5" fill="#141414" stroke="#9a9a9a" stroke-width="1.3"/>
+<path d="M 1240.0 673.0 L 1228.0 673.0 M 1240.0 668.0 L 1228.0 668.0" stroke="#9a9a9a" stroke-width="1.3" fill="none"/>
+<path d="M 1454 586 C 1454 633, 1422.6666666666667 633, 1422.6666666666667 680" fill="none" stroke="#9a9a9a" stroke-width="1.2" opacity="0.85"/>
+<path d="M 1447.0 586.0 L 1454.0 597.0 M 1461.0 586.0 L 1454.0 597.0 M 1454.0 586.0 L 1454.0 597.0" stroke="#9a9a9a" stroke-width="1.3" fill="none"/><circle cx="1454.0" cy="601.0" r="3.5" fill="#141414" stroke="#9a9a9a" stroke-width="1.3"/>
+<path d="M 1428.7 673.0 L 1416.7 673.0 M 1428.7 668.0 L 1416.7 668.0" stroke="#9a9a9a" stroke-width="1.3" fill="none"/>
+<path d="M 1407 540 C 1407 493, 825.3333333333334 493, 825.3333333333334 446" fill="none" stroke="#9a9a9a" stroke-width="1.2" opacity="0.85"/>
+<path d="M 1414.0 540.0 L 1407.0 529.0 M 1400.0 540.0 L 1407.0 529.0 M 1407.0 540.0 L 1407.0 529.0" stroke="#9a9a9a" stroke-width="1.3" fill="none"/><circle cx="1407.0" cy="525.0" r="3.5" fill="#141414" stroke="#9a9a9a" stroke-width="1.3"/>
+<path d="M 819.3 453.0 L 831.3 453.0 M 819.3 458.0 L 831.3 458.0" stroke="#9a9a9a" stroke-width="1.3" fill="none"/>
+<path d="M 1501 540 C 1501 493, 1692.8 493, 1692.8 446" fill="none" stroke="#9a9a9a" stroke-width="1.2" opacity="0.85"/>
+<path d="M 1508.0 540.0 L 1501.0 529.0 M 1494.0 540.0 L 1501.0 529.0 M 1501.0 540.0 L 1501.0 529.0" stroke="#9a9a9a" stroke-width="1.3" fill="none"/><circle cx="1501.0" cy="525.0" r="3.5" fill="#141414" stroke="#9a9a9a" stroke-width="1.3"/>
+<path d="M 1686.8 453.0 L 1698.8 453.0 M 1686.8 458.0 L 1698.8 458.0" stroke="#9a9a9a" stroke-width="1.3" fill="none"/>
+<path d="M 1454 540 C 1454 493, 1265.3333333333333 493, 1265.3333333333333 446" fill="none" stroke="#9a9a9a" stroke-width="1.2" opacity="0.85"/>
+<path d="M 1461.0 540.0 L 1454.0 529.0 M 1447.0 540.0 L 1454.0 529.0 M 1454.0 540.0 L 1454.0 529.0" stroke="#9a9a9a" stroke-width="1.3" fill="none"/><circle cx="1454.0" cy="525.0" r="3.5" fill="#141414" stroke="#9a9a9a" stroke-width="1.3"/>
+<path d="M 1259.3 453.0 L 1271.3 453.0 M 1259.3 458.0 L 1271.3 458.0" stroke="#9a9a9a" stroke-width="1.3" fill="none"/>
+<path d="M 1501 586 C 1501 633, 1642.6666666666667 633, 1642.6666666666667 680" fill="none" stroke="#9a9a9a" stroke-width="1.2" opacity="0.85"/>
+<path d="M 1494.0 586.0 L 1501.0 597.0 M 1508.0 586.0 L 1501.0 597.0 M 1501.0 586.0 L 1501.0 597.0" stroke="#9a9a9a" stroke-width="1.3" fill="none"/><circle cx="1501.0" cy="601.0" r="3.5" fill="#141414" stroke="#9a9a9a" stroke-width="1.3"/>
+<path d="M 1648.7 673.0 L 1636.7 673.0" stroke="#9a9a9a" stroke-width="1.3" fill="none"/><circle cx="1642.7" cy="665.0" r="3.5" fill="#141414" stroke="#9a9a9a" stroke-width="1.3"/>
+<path d="M 1627 540 C 1627 493, 856.6666666666667 493, 856.6666666666667 446" fill="none" stroke="#9a9a9a" stroke-width="1.2" opacity="0.85"/>
+<path d="M 1634.0 540.0 L 1627.0 529.0 M 1620.0 540.0 L 1627.0 529.0 M 1627.0 540.0 L 1627.0 529.0" stroke="#9a9a9a" stroke-width="1.3" fill="none"/><circle cx="1627.0" cy="525.0" r="3.5" fill="#141414" stroke="#9a9a9a" stroke-width="1.3"/>
+<path d="M 850.7 453.0 L 862.7 453.0 M 850.7 458.0 L 862.7 458.0" stroke="#9a9a9a" stroke-width="1.3" fill="none"/>
+<path d="M 1721 540 C 1721 493, 1730.4 493, 1730.4 446" fill="none" stroke="#9a9a9a" stroke-width="1.2" opacity="0.85"/>
+<path d="M 1728.0 540.0 L 1721.0 529.0 M 1714.0 540.0 L 1721.0 529.0 M 1721.0 540.0 L 1721.0 529.0" stroke="#9a9a9a" stroke-width="1.3" fill="none"/><circle cx="1721.0" cy="525.0" r="3.5" fill="#141414" stroke="#9a9a9a" stroke-width="1.3"/>
+<path d="M 1724.4 453.0 L 1736.4 453.0 M 1724.4 458.0 L 1736.4 458.0" stroke="#9a9a9a" stroke-width="1.3" fill="none"/>
+<path d="M 1674 540 C 1674 493, 1296.6666666666667 493, 1296.6666666666667 446" fill="none" stroke="#9a9a9a" stroke-width="1.2" opacity="0.85"/>
+<path d="M 1681.0 540.0 L 1674.0 529.0 M 1667.0 540.0 L 1674.0 529.0 M 1674.0 540.0 L 1674.0 529.0" stroke="#9a9a9a" stroke-width="1.3" fill="none"/><circle cx="1674.0" cy="525.0" r="3.5" fill="#141414" stroke="#9a9a9a" stroke-width="1.3"/>
+<path d="M 1290.7 453.0 L 1302.7 453.0 M 1290.7 458.0 L 1302.7 458.0" stroke="#9a9a9a" stroke-width="1.3" fill="none"/>
+<path d="M 1642.6666666666667 586 C 1642.6666666666667 633, 1485.3333333333333 633, 1485.3333333333333 680" fill="none" stroke="#9a9a9a" stroke-width="1.2" opacity="0.85"/>
+<path d="M 1635.7 586.0 L 1642.7 597.0 M 1649.7 586.0 L 1642.7 597.0 M 1642.7 586.0 L 1642.7 597.0" stroke="#9a9a9a" stroke-width="1.3" fill="none"/><circle cx="1642.7" cy="601.0" r="3.5" fill="#141414" stroke="#9a9a9a" stroke-width="1.3"/>
+<path d="M 1491.3 673.0 L 1479.3 673.0 M 1491.3 668.0 L 1479.3 668.0" stroke="#9a9a9a" stroke-width="1.3" fill="none"/>
+<path d="M 1705.3333333333333 586 C 1705.3333333333333 633, 1705.3333333333333 633, 1705.3333333333333 680" fill="none" stroke="#9a9a9a" stroke-width="1.2" opacity="0.85"/>
+<path d="M 1698.3 586.0 L 1705.3 597.0 M 1712.3 586.0 L 1705.3 597.0 M 1705.3 586.0 L 1705.3 597.0" stroke="#9a9a9a" stroke-width="1.3" fill="none"/><circle cx="1705.3" cy="601.0" r="3.5" fill="#141414" stroke="#9a9a9a" stroke-width="1.3"/>
+<path d="M 1711.3 673.0 L 1699.3 673.0" stroke="#9a9a9a" stroke-width="1.3" fill="none"/><circle cx="1705.3" cy="665.0" r="3.5" fill="#141414" stroke="#9a9a9a" stroke-width="1.3"/>
+<path d="M 1360 883 C 1336 883, 1352 883, 1328 883" fill="none" stroke="#9a9a9a" stroke-width="1.2" opacity="0.85"/>
+<path d="M 1360.0 876.0 L 1349.0 883.0 M 1360.0 890.0 L 1349.0 883.0 M 1360.0 883.0 L 1349.0 883.0" stroke="#9a9a9a" stroke-width="1.3" fill="none"/><circle cx="1345.0" cy="883.0" r="3.5" fill="#141414" stroke="#9a9a9a" stroke-width="1.3"/>
+<path d="M 1335.0 889.0 L 1335.0 877.0 M 1340.0 889.0 L 1340.0 877.0" stroke="#9a9a9a" stroke-width="1.3" fill="none"/>
+<path d="M 1234 960 C 1234 933, 1234 933, 1234 906" fill="none" stroke="#9a9a9a" stroke-width="1.2" opacity="0.85"/>
+<path d="M 1241.0 960.0 L 1234.0 949.0 M 1227.0 960.0 L 1234.0 949.0 M 1234.0 960.0 L 1234.0 949.0" stroke="#9a9a9a" stroke-width="1.3" fill="none"/><circle cx="1234.0" cy="945.0" r="3.5" fill="#141414" stroke="#9a9a9a" stroke-width="1.3"/>
+<path d="M 1228.0 913.0 L 1240.0 913.0 M 1228.0 918.0 L 1240.0 918.0" stroke="#9a9a9a" stroke-width="1.3" fill="none"/>
+<path d="M 1234 1060 C 1234 1033, 1234 1033, 1234 1006" fill="none" stroke="#9a9a9a" stroke-width="1.2" opacity="0.85"/>
+<path d="M 1241.0 1060.0 L 1234.0 1049.0 M 1227.0 1060.0 L 1234.0 1049.0 M 1234.0 1060.0 L 1234.0 1049.0" stroke="#9a9a9a" stroke-width="1.3" fill="none"/><circle cx="1234.0" cy="1045.0" r="3.5" fill="#141414" stroke="#9a9a9a" stroke-width="1.3"/>
+<path d="M 1228.0 1013.0 L 1240.0 1013.0 M 1228.0 1018.0 L 1240.0 1018.0" stroke="#9a9a9a" stroke-width="1.3" fill="none"/>
+<path d="M 1454 1010 C 1454 958, 1281 958, 1281 906" fill="none" stroke="#9a9a9a" stroke-width="1.2" opacity="0.85"/>
+<path d="M 1461.0 1010.0 L 1454.0 999.0 M 1447.0 1010.0 L 1454.0 999.0 M 1454.0 1010.0 L 1454.0 999.0" stroke="#9a9a9a" stroke-width="1.3" fill="none"/><circle cx="1454.0" cy="995.0" r="3.5" fill="#141414" stroke="#9a9a9a" stroke-width="1.3"/>
+<path d="M 1275.0 913.0 L 1287.0 913.0 M 1275.0 918.0 L 1287.0 918.0" stroke="#9a9a9a" stroke-width="1.3" fill="none"/>
+<path d="M 1360 1033 C 1336 1033, 1352 1083, 1328 1083" fill="none" stroke="#9a9a9a" stroke-width="1.2" opacity="0.85"/>
+<path d="M 1360.0 1026.0 L 1349.0 1033.0 M 1360.0 1040.0 L 1349.0 1033.0 M 1360.0 1033.0 L 1349.0 1033.0" stroke="#9a9a9a" stroke-width="1.3" fill="none"/><circle cx="1345.0" cy="1033.0" r="3.5" fill="#141414" stroke="#9a9a9a" stroke-width="1.3"/>
+<path d="M 1335.0 1089.0 L 1335.0 1077.0" stroke="#9a9a9a" stroke-width="1.3" fill="none"/><circle cx="1343.0" cy="1083.0" r="3.5" fill="#141414" stroke="#9a9a9a" stroke-width="1.3"/>
+<path d="M 1014 960 C 1014 933, 1187 933, 1187 906" fill="none" stroke="#9a9a9a" stroke-width="1.2" opacity="0.85"/>
+<path d="M 1021.0 960.0 L 1014.0 949.0 M 1007.0 960.0 L 1014.0 949.0 M 1014.0 960.0 L 1014.0 949.0" stroke="#9a9a9a" stroke-width="1.3" fill="none"/><circle cx="1014.0" cy="945.0" r="3.5" fill="#141414" stroke="#9a9a9a" stroke-width="1.3"/>
+<path d="M 1181.0 913.0 L 1193.0 913.0 M 1181.0 918.0 L 1193.0 918.0" stroke="#9a9a9a" stroke-width="1.3" fill="none"/>
+<path d="M 1108 883 C 1132 883, 1116 883, 1140 883" fill="none" stroke="#9a9a9a" stroke-width="1.2" opacity="0.85"/>
+<path d="M 1108.0 890.0 L 1119.0 883.0 M 1108.0 876.0 L 1119.0 883.0 M 1108.0 883.0 L 1119.0 883.0" stroke="#9a9a9a" stroke-width="1.3" fill="none"/><circle cx="1123.0" cy="883.0" r="3.5" fill="#141414" stroke="#9a9a9a" stroke-width="1.3"/>
+<path d="M 1133.0 877.0 L 1133.0 889.0" stroke="#9a9a9a" stroke-width="1.3" fill="none"/><circle cx="1125.0" cy="883.0" r="3.5" fill="#141414" stroke="#9a9a9a" stroke-width="1.3"/>
+<path d="M 1662.6666666666667 1060 C 1662.6666666666667 1033, 1662.6666666666667 1033, 1662.6666666666667 1006" fill="none" stroke="#9a9a9a" stroke-width="1.2" opacity="0.85"/>
+<path d="M 1669.7 1060.0 L 1662.7 1049.0 M 1655.7 1060.0 L 1662.7 1049.0 M 1662.7 1060.0 L 1662.7 1049.0" stroke="#9a9a9a" stroke-width="1.3" fill="none"/><circle cx="1662.7" cy="1045.0" r="3.5" fill="#141414" stroke="#9a9a9a" stroke-width="1.3"/>
+<path d="M 1656.7 1013.0 L 1668.7 1013.0 M 1656.7 1018.0 L 1668.7 1018.0" stroke="#9a9a9a" stroke-width="1.3" fill="none"/>
+<path d="M 1725.3333333333333 1060 C 1725.3333333333333 1033, 1725.3333333333333 1033, 1725.3333333333333 1006" fill="none" stroke="#9a9a9a" stroke-width="1.2" opacity="0.85"/>
+<path d="M 1732.3 1060.0 L 1725.3 1049.0 M 1718.3 1060.0 L 1725.3 1049.0 M 1725.3 1060.0 L 1725.3 1049.0" stroke="#9a9a9a" stroke-width="1.3" fill="none"/><circle cx="1725.3" cy="1045.0" r="3.5" fill="#141414" stroke="#9a9a9a" stroke-width="1.3"/>
+<path d="M 1719.3 1013.0 L 1731.3 1013.0 M 1719.3 1018.0 L 1731.3 1018.0" stroke="#9a9a9a" stroke-width="1.3" fill="none"/>
+<path d="M 1914 1060 C 1914 1033, 1914 1033, 1914 1006" fill="none" stroke="#9a9a9a" stroke-width="1.2" opacity="0.85"/>
+<path d="M 1921.0 1060.0 L 1914.0 1049.0 M 1907.0 1060.0 L 1914.0 1049.0 M 1914.0 1060.0 L 1914.0 1049.0" stroke="#9a9a9a" stroke-width="1.3" fill="none"/><circle cx="1914.0" cy="1045.0" r="3.5" fill="#141414" stroke="#9a9a9a" stroke-width="1.3"/>
+<path d="M 1908.0 1013.0 L 1920.0 1013.0 M 1908.0 1018.0 L 1920.0 1018.0" stroke="#9a9a9a" stroke-width="1.3" fill="none"/>
+<path d="M 448 153 C 684 153, 684 153, 920 153" fill="none" stroke="#d9a441" stroke-width="1.1" stroke-dasharray="5 4" opacity="0.6"/>
+<path d="M 605.3333333333334 586 C 605.3333333333334 806, 1674 806, 1674 726" fill="none" stroke="#d9a441" stroke-width="1.1" stroke-dasharray="5 4" opacity="0.6"/>
+<path d="M 134 920 C 134 683, 307 683, 307 446" fill="none" stroke="#d9a441" stroke-width="1.1" stroke-dasharray="5 4" opacity="0.6"/>
+<path d="M 134 980 C 134 713, 330.5 713, 330.5 446" fill="none" stroke="#d9a441" stroke-width="1.1" stroke-dasharray="5 4" opacity="0.6"/>
+<path d="M 134 1040 C 134 743, 354 743, 354 446" fill="none" stroke="#d9a441" stroke-width="1.1" stroke-dasharray="5 4" opacity="0.6"/>
+<path d="M 134 1160 C 134 803, 377.5 803, 377.5 446" fill="none" stroke="#d9a441" stroke-width="1.1" stroke-dasharray="5 4" opacity="0.6"/>
+<path d="M 354 920 C 354 683, 1617.6 683, 1617.6 446" fill="none" stroke="#d9a441" stroke-width="1.1" stroke-dasharray="5 4" opacity="0.6"/>
+<path d="M 592.8 920 C 592.8 683, 762.6666666666666 683, 762.6666666666666 446" fill="none" stroke="#d9a441" stroke-width="1.1" stroke-dasharray="5 4" opacity="0.6"/>
+<path d="M 630.4 920 C 630.4 683, 1202.6666666666667 683, 1202.6666666666667 446" fill="none" stroke="#d9a441" stroke-width="1.1" stroke-dasharray="5 4" opacity="0.6"/>
+<path d="M 555.2 920 C 555.2 753, 542.6666666666666 753, 542.6666666666666 586" fill="none" stroke="#d9a441" stroke-width="1.1" stroke-dasharray="5 4" opacity="0.6"/>
+<path d="M 517.6 920 C 517.6 683, 424.5 683, 424.5 446" fill="none" stroke="#d9a441" stroke-width="1.1" stroke-dasharray="5 4" opacity="0.6"/>
+<path d="M 134 860 C 134 780, 747 780, 747 860" fill="none" stroke="#d9a441" stroke-width="1.1" stroke-dasharray="5 4" opacity="0.6"/>
+<path d="M 354 860 C 354 780, 794 780, 794 860" fill="none" stroke="#d9a441" stroke-width="1.1" stroke-dasharray="5 4" opacity="0.6"/>
+<path d="M 574 860 C 574 780, 841 780, 841 860" fill="none" stroke="#d9a441" stroke-width="1.1" stroke-dasharray="5 4" opacity="0.6"/>
+<rect x="920" y="130" width="188" height="46" rx="6" fill="#1f1f1f" stroke="#3d3d3d"/>
+<rect x="920" y="138" width="3" height="30" rx="1.5" fill="#5aa0f0"/>
+<text x="932" y="149" font-size="12" font-weight="600" fill="#f0f0f0">User</text>
+<text x="932" y="166" font-size="10.5" fill="#8f8f8f">Tizimga kiruvchi hisob</text>
+<rect x="40" y="130" width="188" height="46" rx="6" fill="#1f1f1f" stroke="#3d3d3d"/>
+<rect x="40" y="138" width="3" height="30" rx="1.5" fill="#5aa0f0"/>
+<text x="52" y="149" font-size="12" font-weight="600" fill="#f0f0f0">Permission</text>
+<text x="52" y="166" font-size="10.5" fill="#8f8f8f">Ruxsat nomi</text>
+<rect x="260" y="130" width="188" height="46" rx="6" fill="#1f1f1f" stroke="#3d3d3d"/>
+<rect x="260" y="138" width="3" height="30" rx="1.5" fill="#5aa0f0"/>
+<text x="272" y="149" font-size="12" font-weight="600" fill="#f0f0f0">RolePermission</text>
+<text x="272" y="166" font-size="10.5" fill="#8f8f8f">Rol ↔ ruxsat</text>
+<rect x="480" y="40" width="188" height="46" rx="6" fill="#1f1f1f" stroke="#3d3d3d"/>
+<rect x="480" y="48" width="3" height="30" rx="1.5" fill="#5aa0f0"/>
+<text x="492" y="59" font-size="12" font-weight="600" fill="#f0f0f0">UserProfile</text>
+<text x="492" y="76" font-size="10.5" fill="#8f8f8f">AI uchun shaxsiy profil</text>
+<rect x="700" y="40" width="188" height="46" rx="6" fill="#1f1f1f" stroke="#3d3d3d"/>
+<rect x="700" y="48" width="3" height="30" rx="1.5" fill="#5aa0f0"/>
+<text x="712" y="59" font-size="12" font-weight="600" fill="#f0f0f0">UserInvitation</text>
+<text x="712" y="76" font-size="10.5" fill="#8f8f8f">Taklif tokeni</text>
+<rect x="920" y="40" width="188" height="46" rx="6" fill="#1f1f1f" stroke="#3d3d3d"/>
+<rect x="920" y="48" width="3" height="30" rx="1.5" fill="#5aa0f0"/>
+<text x="932" y="59" font-size="12" font-weight="600" fill="#f0f0f0">LoginCode</text>
+<text x="932" y="76" font-size="10.5" fill="#8f8f8f">Bir martalik kirish kodi</text>
+<rect x="1140" y="40" width="188" height="46" rx="6" fill="#1f1f1f" stroke="#3d3d3d"/>
+<rect x="1140" y="48" width="3" height="30" rx="1.5" fill="#5aa0f0"/>
+<text x="1152" y="59" font-size="12" font-weight="600" fill="#f0f0f0">ChatSession</text>
+<text x="1152" y="76" font-size="10.5" fill="#8f8f8f">AI chat suhbati</text>
+<rect x="1360" y="40" width="188" height="46" rx="6" fill="#1f1f1f" stroke="#3d3d3d"/>
+<rect x="1360" y="48" width="3" height="30" rx="1.5" fill="#5aa0f0"/>
+<text x="1372" y="59" font-size="12" font-weight="600" fill="#f0f0f0">Chat</text>
+<text x="1372" y="76" font-size="10.5" fill="#8f8f8f">Chat xabari</text>
+<rect x="1360" y="130" width="188" height="46" rx="6" fill="#1f1f1f" stroke="#3d3d3d"/>
+<rect x="1360" y="138" width="3" height="30" rx="1.5" fill="#5aa0f0"/>
+<text x="1372" y="149" font-size="12" font-weight="600" fill="#f0f0f0">AiUsageLog</text>
+<text x="1372" y="166" font-size="10.5" fill="#8f8f8f">AI so'rovlar jurnali</text>
+<rect x="1600" y="40" width="188" height="46" rx="6" fill="#1f1f1f" stroke="#3d3d3d"/>
+<rect x="1600" y="48" width="3" height="30" rx="1.5" fill="#a58cf0"/>
+<text x="1612" y="59" font-size="12" font-weight="600" fill="#f0f0f0">AiSettings</text>
+<text x="1612" y="76" font-size="10.5" fill="#8f8f8f">AI global sozlama</text>
+<rect x="1820" y="40" width="188" height="46" rx="6" fill="#1f1f1f" stroke="#3d3d3d"/>
+<rect x="1820" y="48" width="3" height="30" rx="1.5" fill="#a58cf0"/>
+<text x="1832" y="59" font-size="12" font-weight="600" fill="#f0f0f0">AiToolConfig</text>
+<text x="1832" y="76" font-size="10.5" fill="#8f8f8f">AI tool ruxsatlari</text>
+<rect x="1600" y="130" width="188" height="46" rx="6" fill="#1f1f1f" stroke="#3d3d3d"/>
+<rect x="1600" y="138" width="3" height="30" rx="1.5" fill="#a58cf0"/>
+<text x="1612" y="149" font-size="12" font-weight="600" fill="#f0f0f0">AiModel</text>
+<text x="1612" y="166" font-size="10.5" fill="#8f8f8f">AI modellar ro'yxati</text>
+<rect x="810" y="280" width="188" height="46" rx="6" fill="#1f1f1f" stroke="#3d3d3d"/>
+<rect x="810" y="288" width="3" height="30" rx="1.5" fill="#5cc28a"/>
+<text x="822" y="299" font-size="12" font-weight="600" fill="#f0f0f0">Cohort</text>
+<text x="822" y="316" font-size="10.5" fill="#8f8f8f">Oqim (qabul yili)</text>
+<rect x="1030" y="280" width="188" height="46" rx="6" fill="#1f1f1f" stroke="#3d3d3d"/>
+<rect x="1030" y="288" width="3" height="30" rx="1.5" fill="#5cc28a"/>
+<text x="1042" y="299" font-size="12" font-weight="600" fill="#f0f0f0">ParentGroup</text>
+<text x="1042" y="316" font-size="10.5" fill="#8f8f8f">Umumiy (ota) guruh</text>
+<rect x="260" y="400" width="188" height="46" rx="6" fill="#1f1f1f" stroke="#3d3d3d"/>
+<rect x="260" y="408" width="3" height="30" rx="1.5" fill="#5cc28a"/>
+<text x="272" y="419" font-size="12" font-weight="600" fill="#f0f0f0">Student</text>
+<text x="272" y="436" font-size="10.5" fill="#8f8f8f">Talaba</text>
+<rect x="480" y="400" width="188" height="46" rx="6" fill="#1f1f1f" stroke="#3d3d3d"/>
+<rect x="480" y="408" width="3" height="30" rx="1.5" fill="#5cc28a"/>
+<text x="492" y="419" font-size="12" font-weight="600" fill="#f0f0f0">StudentGroup</text>
+<text x="492" y="436" font-size="10.5" fill="#8f8f8f">Talaba ↔ guruh a'zoligi</text>
+<rect x="700" y="400" width="188" height="46" rx="6" fill="#1f1f1f" stroke="#3d3d3d"/>
+<rect x="700" y="408" width="3" height="30" rx="1.5" fill="#5cc28a"/>
+<text x="712" y="419" font-size="12" font-weight="600" fill="#f0f0f0">Group</text>
+<text x="712" y="436" font-size="10.5" fill="#8f8f8f">Akademik guruh</text>
+<rect x="1140" y="400" width="188" height="46" rx="6" fill="#1f1f1f" stroke="#3d3d3d"/>
+<rect x="1140" y="408" width="3" height="30" rx="1.5" fill="#5cc28a"/>
+<text x="1152" y="419" font-size="12" font-weight="600" fill="#f0f0f0">Subject</text>
+<text x="1152" y="436" font-size="10.5" fill="#8f8f8f">Fan</text>
+<rect x="1360" y="400" width="188" height="46" rx="6" fill="#1f1f1f" stroke="#3d3d3d"/>
+<rect x="1360" y="408" width="3" height="30" rx="1.5" fill="#5cc28a"/>
+<text x="1372" y="419" font-size="12" font-weight="600" fill="#f0f0f0">_SubjectToTeacher</text>
+<text x="1372" y="436" font-size="10.5" fill="#8f8f8f">Fan ↔ o'qituvchi (M:N)</text>
+<rect x="1580" y="400" width="188" height="46" rx="6" fill="#1f1f1f" stroke="#3d3d3d"/>
+<rect x="1580" y="408" width="3" height="30" rx="1.5" fill="#5cc28a"/>
+<text x="1592" y="419" font-size="12" font-weight="600" fill="#f0f0f0">Teacher</text>
+<text x="1592" y="436" font-size="10.5" fill="#8f8f8f">O'qituvchi</text>
+<rect x="1800" y="400" width="188" height="46" rx="6" fill="#1f1f1f" stroke="#3d3d3d"/>
+<rect x="1800" y="408" width="3" height="30" rx="1.5" fill="#5cc28a"/>
+<text x="1812" y="419" font-size="12" font-weight="600" fill="#f0f0f0">Department</text>
+<text x="1812" y="436" font-size="10.5" fill="#8f8f8f">Kafedra</text>
+<rect x="40" y="540" width="188" height="46" rx="6" fill="#1f1f1f" stroke="#3d3d3d"/>
+<rect x="40" y="548" width="3" height="30" rx="1.5" fill="#f0a050"/>
+<text x="52" y="559" font-size="12" font-weight="600" fill="#f0f0f0">GradeRecord</text>
+<text x="52" y="576" font-size="10.5" fill="#8f8f8f">Bitta baho</text>
+<rect x="260" y="540" width="188" height="46" rx="6" fill="#1f1f1f" stroke="#3d3d3d"/>
+<rect x="260" y="548" width="3" height="30" rx="1.5" fill="#f0a050"/>
+<text x="272" y="559" font-size="12" font-weight="600" fill="#f0f0f0">Attendance</text>
+<text x="272" y="576" font-size="10.5" fill="#8f8f8f">Davomat</text>
+<rect x="480" y="540" width="188" height="46" rx="6" fill="#1f1f1f" stroke="#3d3d3d"/>
+<rect x="480" y="548" width="3" height="30" rx="1.5" fill="#f0a050"/>
+<text x="492" y="559" font-size="12" font-weight="600" fill="#f0f0f0">Lesson</text>
+<text x="492" y="576" font-size="10.5" fill="#8f8f8f">Aniq dars (sana-vaqt)</text>
+<rect x="920" y="540" width="188" height="46" rx="6" fill="#1f1f1f" stroke="#3d3d3d"/>
+<rect x="920" y="548" width="3" height="30" rx="1.5" fill="#f0a050"/>
+<text x="932" y="559" font-size="12" font-weight="600" fill="#f0f0f0">GradeBook</text>
+<text x="932" y="576" font-size="10.5" fill="#8f8f8f">Baholar jurnali</text>
+<rect x="1360" y="540" width="188" height="46" rx="6" fill="#1f1f1f" stroke="#3d3d3d"/>
+<rect x="1360" y="548" width="3" height="30" rx="1.5" fill="#f0a050"/>
+<text x="1372" y="559" font-size="12" font-weight="600" fill="#f0f0f0">Schedule</text>
+<text x="1372" y="576" font-size="10.5" fill="#8f8f8f">Sanali dars jadvali</text>
+<rect x="1580" y="540" width="188" height="46" rx="6" fill="#1f1f1f" stroke="#3d3d3d"/>
+<rect x="1580" y="548" width="3" height="30" rx="1.5" fill="#f0a050"/>
+<text x="1592" y="559" font-size="12" font-weight="600" fill="#f0f0f0">ScheduleEntry</text>
+<text x="1592" y="576" font-size="10.5" fill="#8f8f8f">Haftalik jadval shabloni</text>
+<rect x="1140" y="680" width="188" height="46" rx="6" fill="#1f1f1f" stroke="#3d3d3d"/>
+<rect x="1140" y="688" width="3" height="30" rx="1.5" fill="#f0a050"/>
+<text x="1152" y="699" font-size="12" font-weight="600" fill="#f0f0f0">CalendarDay</text>
+<text x="1152" y="716" font-size="10.5" fill="#8f8f8f">Kalendar kuni</text>
+<rect x="1360" y="680" width="188" height="46" rx="6" fill="#1f1f1f" stroke="#3d3d3d"/>
+<rect x="1360" y="688" width="3" height="30" rx="1.5" fill="#f0a050"/>
+<text x="1372" y="699" font-size="12" font-weight="600" fill="#f0f0f0">TimeSlot</text>
+<text x="1372" y="716" font-size="10.5" fill="#8f8f8f">Para vaqti</text>
+<rect x="1580" y="680" width="188" height="46" rx="6" fill="#1f1f1f" stroke="#3d3d3d"/>
+<rect x="1580" y="688" width="3" height="30" rx="1.5" fill="#f0a050"/>
+<text x="1592" y="699" font-size="12" font-weight="600" fill="#f0f0f0">Room</text>
+<text x="1592" y="716" font-size="10.5" fill="#8f8f8f">Xona / auditoriya</text>
+<rect x="40" y="860" width="188" height="46" rx="6" fill="#1f1f1f" stroke="#3d3d3d"/>
+<rect x="40" y="868" width="3" height="30" rx="1.5" fill="#9a9a9a"/>
+<text x="52" y="879" font-size="11" font-weight="600" fill="#f0f0f0">StudentsSheetsSyncState</text>
+<text x="52" y="896" font-size="10.5" fill="#8f8f8f">Talabalar sync holati</text>
+<rect x="40" y="920" width="188" height="46" rx="6" fill="#1f1f1f" stroke="#3d3d3d"/>
+<rect x="40" y="928" width="3" height="30" rx="1.5" fill="#9a9a9a"/>
+<text x="52" y="939" font-size="11" font-weight="600" fill="#f0f0f0">StudentsSheetsRowState</text>
+<text x="52" y="956" font-size="10.5" fill="#8f8f8f">Sheet qatori ↔ talaba</text>
+<rect x="40" y="980" width="188" height="46" rx="6" fill="#1f1f1f" stroke="#3d3d3d"/>
+<rect x="40" y="988" width="3" height="30" rx="1.5" fill="#9a9a9a"/>
+<text x="52" y="999" font-size="10" font-weight="600" fill="#f0f0f0">StudentsSheetsOutboxEvent</text>
+<text x="52" y="1016" font-size="10.5" fill="#8f8f8f">DB → Sheet navbati</text>
+<rect x="40" y="1040" width="188" height="46" rx="6" fill="#1f1f1f" stroke="#3d3d3d"/>
+<rect x="40" y="1048" width="3" height="30" rx="1.5" fill="#9a9a9a"/>
+<text x="52" y="1059" font-size="11" font-weight="600" fill="#f0f0f0">StudentsSheetsSyncLog</text>
+<text x="52" y="1076" font-size="10.5" fill="#8f8f8f">Talabalar sync jurnali</text>
+<rect x="40" y="1100" width="188" height="46" rx="6" fill="#1f1f1f" stroke="#3d3d3d"/>
+<rect x="40" y="1108" width="3" height="30" rx="1.5" fill="#9a9a9a"/>
+<text x="52" y="1119" font-size="10" font-weight="600" fill="#f0f0f0">StudentsSheetsWorkerState</text>
+<text x="52" y="1136" font-size="10.5" fill="#8f8f8f">Talabalar worker holati</text>
+<rect x="40" y="1160" width="188" height="46" rx="6" fill="#1f1f1f" stroke="#3d3d3d"/>
+<rect x="40" y="1168" width="3" height="30" rx="1.5" fill="#9a9a9a"/>
+<text x="52" y="1179" font-size="11" font-weight="600" fill="#f0f0f0">StudentsSheetsConflict</text>
+<text x="52" y="1196" font-size="10.5" fill="#8f8f8f">Sheet ↔ DB ziddiyati</text>
+<rect x="260" y="860" width="188" height="46" rx="6" fill="#1f1f1f" stroke="#3d3d3d"/>
+<rect x="260" y="868" width="3" height="30" rx="1.5" fill="#9a9a9a"/>
+<text x="272" y="879" font-size="11" font-weight="600" fill="#f0f0f0">TeachersSheetsSyncState</text>
+<text x="272" y="896" font-size="10.5" fill="#8f8f8f">O'qituvchilar sync holati</text>
+<rect x="260" y="920" width="188" height="46" rx="6" fill="#1f1f1f" stroke="#3d3d3d"/>
+<rect x="260" y="928" width="3" height="30" rx="1.5" fill="#9a9a9a"/>
+<text x="272" y="939" font-size="11" font-weight="600" fill="#f0f0f0">TeachersSheetsSyncLog</text>
+<text x="272" y="956" font-size="10.5" fill="#8f8f8f">O'qituvchilar sync jurnali</text>
+<rect x="260" y="980" width="188" height="46" rx="6" fill="#1f1f1f" stroke="#3d3d3d"/>
+<rect x="260" y="988" width="3" height="30" rx="1.5" fill="#9a9a9a"/>
+<text x="272" y="999" font-size="10" font-weight="600" fill="#f0f0f0">TeachersSheetsWorkerState</text>
+<text x="272" y="1016" font-size="10.5" fill="#8f8f8f">O'qituvchilar worker</text>
+<rect x="480" y="860" width="188" height="46" rx="6" fill="#1f1f1f" stroke="#3d3d3d"/>
+<rect x="480" y="868" width="3" height="30" rx="1.5" fill="#9a9a9a"/>
+<text x="492" y="879" font-size="10" font-weight="600" fill="#f0f0f0">AttendanceSheetsSyncState</text>
+<text x="492" y="896" font-size="10.5" fill="#8f8f8f">Davomat sync holati</text>
+<rect x="480" y="920" width="188" height="46" rx="6" fill="#1f1f1f" stroke="#3d3d3d"/>
+<rect x="480" y="928" width="3" height="30" rx="1.5" fill="#9a9a9a"/>
+<text x="492" y="939" font-size="11" font-weight="600" fill="#f0f0f0">AttendanceSheetsSyncLog</text>
+<text x="492" y="956" font-size="10.5" fill="#8f8f8f">Davomat sync jurnali</text>
+<rect x="480" y="980" width="188" height="46" rx="6" fill="#1f1f1f" stroke="#3d3d3d"/>
+<rect x="480" y="988" width="3" height="30" rx="1.5" fill="#9a9a9a"/>
+<text x="492" y="999" font-size="10" font-weight="600" fill="#f0f0f0">AttendanceSheetsWorkerState</text>
+<text x="492" y="1016" font-size="10.5" fill="#8f8f8f">Davomat worker</text>
+<rect x="700" y="860" width="188" height="46" rx="6" fill="#1f1f1f" stroke="#3d3d3d"/>
+<rect x="700" y="868" width="3" height="30" rx="1.5" fill="#9a9a9a"/>
+<text x="712" y="879" font-size="12" font-weight="600" fill="#f0f0f0">SheetsSettings</text>
+<text x="712" y="896" font-size="10.5" fill="#8f8f8f">Spreadsheet ID'lari</text>
+<rect x="1140" y="860" width="188" height="46" rx="6" fill="#1f1f1f" stroke="#3d3d3d"/>
+<rect x="1140" y="868" width="3" height="30" rx="1.5" fill="#4cc4d0"/>
+<text x="1152" y="879" font-size="12" font-weight="600" fill="#f0f0f0">University</text>
+<text x="1152" y="896" font-size="10.5" fill="#8f8f8f">Universitet</text>
+<rect x="920" y="860" width="188" height="46" rx="6" fill="#1f1f1f" stroke="#3d3d3d"/>
+<rect x="920" y="868" width="3" height="30" rx="1.5" fill="#4cc4d0"/>
+<text x="932" y="879" font-size="11" font-weight="600" fill="#f0f0f0">ReceptionistAnnouncement</text>
+<text x="932" y="896" font-size="10.5" fill="#8f8f8f">E'lonlar</text>
+<rect x="1360" y="860" width="188" height="46" rx="6" fill="#1f1f1f" stroke="#3d3d3d"/>
+<rect x="1360" y="868" width="3" height="30" rx="1.5" fill="#4cc4d0"/>
+<text x="1372" y="879" font-size="12" font-weight="600" fill="#f0f0f0">UniversityDiploma</text>
+<text x="1372" y="896" font-size="10.5" fill="#8f8f8f">Diplom turlari</text>
+<rect x="920" y="960" width="188" height="46" rx="6" fill="#1f1f1f" stroke="#3d3d3d"/>
+<rect x="920" y="968" width="3" height="30" rx="1.5" fill="#4cc4d0"/>
+<text x="932" y="979" font-size="12" font-weight="600" fill="#f0f0f0">UniversityFacility</text>
+<text x="932" y="996" font-size="10.5" fill="#8f8f8f">Imkoniyatlar (bino, lab)</text>
+<rect x="1140" y="960" width="188" height="46" rx="6" fill="#1f1f1f" stroke="#3d3d3d"/>
+<rect x="1140" y="968" width="3" height="30" rx="1.5" fill="#4cc4d0"/>
+<text x="1152" y="979" font-size="11" font-weight="600" fill="#f0f0f0">UniversityDepartment</text>
+<text x="1152" y="996" font-size="10.5" fill="#8f8f8f">Fakultet / bo'lim</text>
+<rect x="1360" y="1010" width="188" height="46" rx="6" fill="#1f1f1f" stroke="#3d3d3d"/>
+<rect x="1360" y="1018" width="3" height="30" rx="1.5" fill="#4cc4d0"/>
+<text x="1372" y="1029" font-size="12" font-weight="600" fill="#f0f0f0">UniversityFee</text>
+<text x="1372" y="1046" font-size="10.5" fill="#8f8f8f">To'lov / kontrakt</text>
+<rect x="1140" y="1060" width="188" height="46" rx="6" fill="#1f1f1f" stroke="#3d3d3d"/>
+<rect x="1140" y="1068" width="3" height="30" rx="1.5" fill="#4cc4d0"/>
+<text x="1152" y="1079" font-size="12" font-weight="600" fill="#f0f0f0">UniversitySpecialty</text>
+<text x="1152" y="1096" font-size="10.5" fill="#8f8f8f">Mutaxassislik</text>
+<rect x="1600" y="860" width="188" height="46" rx="6" fill="#1f1f1f" stroke="#3d3d3d"/>
+<rect x="1600" y="868" width="3" height="30" rx="1.5" fill="#e07ab0"/>
+<text x="1612" y="879" font-size="10" font-weight="600" fill="#f0f0f0">ReceptionistKnowledgeBaseEntry</text>
+<text x="1612" y="896" font-size="10.5" fill="#8f8f8f">Bilimlar bazasi</text>
+<rect x="1820" y="860" width="188" height="46" rx="6" fill="#1f1f1f" stroke="#3d3d3d"/>
+<rect x="1820" y="868" width="3" height="30" rx="1.5" fill="#e07ab0"/>
+<text x="1832" y="879" font-size="11" font-weight="600" fill="#f0f0f0">ReceptionistAiAvatar</text>
+<text x="1832" y="896" font-size="10.5" fill="#8f8f8f">LEIA avatar sozlamasi</text>
+<rect x="1600" y="960" width="188" height="46" rx="6" fill="#1f1f1f" stroke="#3d3d3d"/>
+<rect x="1600" y="968" width="3" height="30" rx="1.5" fill="#e07ab0"/>
+<text x="1612" y="979" font-size="11" font-weight="600" fill="#f0f0f0">ReceptionistLocation</text>
+<text x="1612" y="996" font-size="10.5" fill="#8f8f8f">Joylar (bino, qavat)</text>
+<rect x="1820" y="960" width="188" height="46" rx="6" fill="#1f1f1f" stroke="#3d3d3d"/>
+<rect x="1820" y="968" width="3" height="30" rx="1.5" fill="#e07ab0"/>
+<text x="1832" y="979" font-size="11" font-weight="600" fill="#f0f0f0">ReceptionistConversation</text>
+<text x="1832" y="996" font-size="10.5" fill="#8f8f8f">Mehmon suhbati</text>
+<rect x="1600" y="1060" width="188" height="46" rx="6" fill="#1f1f1f" stroke="#3d3d3d"/>
+<rect x="1600" y="1068" width="3" height="30" rx="1.5" fill="#e07ab0"/>
+<text x="1612" y="1079" font-size="11" font-weight="600" fill="#f0f0f0">ReceptionistDirection</text>
+<text x="1612" y="1096" font-size="10.5" fill="#8f8f8f">Yo'l ko'rsatma (A → B)</text>
+<rect x="1820" y="1060" width="188" height="46" rx="6" fill="#1f1f1f" stroke="#3d3d3d"/>
+<rect x="1820" y="1068" width="3" height="30" rx="1.5" fill="#e07ab0"/>
+<text x="1832" y="1079" font-size="12" font-weight="600" fill="#f0f0f0">ReceptionistMessage</text>
+<text x="1832" y="1096" font-size="10.5" fill="#8f8f8f">Suhbat xabari</text>
+</g>
+<path d="M 30 1400 L 74 1400" stroke="#9a9a9a" stroke-width="1.3"/>
+<path d="M 67.0 1394.0 L 67.0 1406.0 M 62.0 1394.0 L 62.0 1406.0" stroke="#9a9a9a" stroke-width="1.3" fill="none"/>
+<text x="84" y="1405" font-size="14" fill="#bdbdbd">aniq bitta (majburiy)</text>
+<path d="M 283.6 1400 L 327.6 1400" stroke="#9a9a9a" stroke-width="1.3"/>
+<path d="M 320.6 1394.0 L 320.6 1406.0" stroke="#9a9a9a" stroke-width="1.3" fill="none"/><circle cx="312.6" cy="1400.0" r="3.5" fill="#141414" stroke="#9a9a9a" stroke-width="1.3"/>
+<text x="337.6" y="1405" font-size="14" fill="#bdbdbd">0 yoki 1 (ixtiyoriy / noyob)</text>
+<path d="M 590.4 1400 L 634.4 1400" stroke="#9a9a9a" stroke-width="1.3"/>
+<path d="M 634.4 1393.0 L 623.4 1400.0 M 634.4 1407.0 L 623.4 1400.0 M 634.4 1400.0 L 623.4 1400.0" stroke="#9a9a9a" stroke-width="1.3" fill="none"/><circle cx="619.4" cy="1400.0" r="3.5" fill="#141414" stroke="#9a9a9a" stroke-width="1.3"/>
+<text x="644.4" y="1405" font-size="14" fill="#bdbdbd">0 yoki ko'p</text>
+<path d="M 768 1400 L 812 1400" stroke="#d9a441" stroke-width="1.3" stroke-dasharray="5 4"/>
+<text x="822" y="1405" font-size="14" fill="#bdbdbd">FK yo'q, faqat qiymat orqali bog'lanish</text>
+<text x="1158.4" y="1405" font-size="13" fill="#8f8f8f">Chiziq belgisi: FK saqlovchi (bola) jadval tomonida — nechta yozuv; ota jadval tomonida — majburiy yoki ixtiyoriy.</text>
+</svg>
